@@ -1,0 +1,330 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+/* =========================
+   COLOR PALETTE
+========================= */
+:root {
+  --men-bg: #d6e6ff;
+  --women-bg: #fde2ff;
+  --unavailable-bg: #dcdcdc;
+
+  --primary: #002772;
+  --secondary: #720060;
+  --text-dark: #1e1e1e;
+  --text-light: #ffffff;
+  --gray: #3f3f3f;
+}
+
+/* =========================
+   GLOBAL RESET
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+}
+
+/* =========================
+   LAYOUT
+========================= */
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* =========================
+   CARD
+========================= */
+.card {
+  max-width: 900px;
+  width: 90%;
+  height: 500px;
+  padding: 60px;
+  border-radius: 10px;
+  background-color: white;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+}
+
+.detail-product{
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 15px;
+}
+
+.product-description{
+    height: 200px;
+    border-bottom: 3px solid #dddddd;
+}
+
+.product-information{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #888888dc;
+}
+
+.product-information p {
+    color: var(--gray);
+}
+
+.detail-information {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+
+
+/* =========================
+   PAGE VARIANT
+========================= */
+/* Men Page start */
+.men-page {
+  background: linear-gradient(
+    to bottom,
+    var(--men-bg) 0%,
+    var(--men-bg) 65%,
+    #ffffff 50%,
+    #ffffff 100%
+  );
+}
+
+.men-product h2{
+    color: var(--primary);
+}
+
+/* .men-buyBtn:hover{
+    background-color: var(--text-light);
+    color: var(--secondary);
+} */
+
+/* Men Page end */
+
+/* Women Page start */
+.women-page {
+  background: linear-gradient(
+    to bottom,
+    var(--women-bg) 0%,
+    var(--women-bg) 65%,
+    #ffffff 50%,
+    #ffffff 100%
+  );
+}
+
+.women-product h2{
+    color: var(--secondary);
+}
+
+/* .women-buyBtn{
+    background-color: var(--secondary);
+    color: #ffffff;
+} */
+/* Women Page end */
+
+/* Unavailable Page start */
+.unavailable-page {
+  background: linear-gradient(
+    to bottom,
+    var(--unavailable-bg) 0%,
+    var(--unavailable-bg) 65%,
+    #ffffff 50%,
+    #ffffff 100%
+  );
+}
+
+.unavailable-page .card{
+  background-image: url(../sad-face.png);
+  background-repeat: no-repeat;
+  background-position: 55% center;
+  background-size: 80%;
+}
+
+.unavailable-card{
+    max-width: 580px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+/* Unavailable Page end */
+
+/* =========================
+   PRODUCT IMAGE
+========================= */
+.card img {
+  width: 200px;
+  object-fit: contain;
+  margin-bottom: 16px;
+}
+
+/* =========================
+   TEXT
+========================= */
+.title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-dark);
+  margin-bottom: 12px;
+}
+
+.category {
+  font-size: 14px;
+  color: var(--gray);
+  margin-bottom: 8px;
+}
+
+.product-description {
+  font-size: 14.5px;
+  margin-bottom: 16px;
+}
+
+.men-price {
+  font-size: 20px;
+  font-weight: bold;
+  color: var(--primary);
+  margin-bottom: 20px;
+}
+
+.women-price {
+  font-size: 20px;
+  font-weight: bold;
+  color: var(--secondary);
+  margin-bottom: 20px;
+}
+
+/* =========================
+   BUTTON
+========================= */
+button {
+  max-width: 250px;
+  width: 100%;
+  padding: 10px 20px;
+  border-radius: 6px;
+  background-color: transparent;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.buttons{
+    display: flex;
+    justify-content: space-between;
+}
+
+.men-buttons button{
+    border: 2px solid var(--primary);
+}
+
+.men-buttons button:last-child{
+    color: var(--primary);
+}
+
+.men-buttons button:last-child:hover {
+  background-color: var(--primary);
+  color: var(--text-light);
+}
+
+.men-buttons button:first-child{
+    background-color: var(--primary);
+    color: var(--text-light);
+}
+
+.men-buttons button:first-child:hover {
+  background-color: var(--text-light);
+  color: var(--primary);
+}
+
+
+.women-buttons button{
+    border: 2px solid var(--secondary);
+}
+
+.women-buttons button:first-child{
+    background-color: var(--secondary);
+    color: var(--text-light);
+}
+
+.women-buttons button:first-child:hover {
+  background-color: var(--text-light);
+  color: var(--secondary);
+}
+
+.women-buttons button:last-child{
+    color: var(--secondary);
+}
+
+.women-buttons button:last-child:hover {
+  background-color: var(--secondary);
+  color: var(--text-light);
+}
+
+.unavailable-card button:hover{
+    background-color: var(--gray);
+    color: var(--text-light);
+}
+
+/* =============== RATING =============== */
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.rating-number {
+  color: var(--gray);
+  font-weight: 500;
+}
+
+.rating-dots .dot {
+  color: #cfcfcf; 
+  font-size: 30px;
+}
+
+.rating-men .rating-dots .dot.filled {
+  color: var(--primary); 
+}
+.rating-women .rating-dots .dot.filled {
+  color: var(--secondary); 
+}
+
+
+
+/* =============== LOADER =============== */
+.loader-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.loader {
+  border: 8px solid #f3f3f3;
+  border-top: 8px solid #002772;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
